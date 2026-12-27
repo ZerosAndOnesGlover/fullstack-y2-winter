@@ -36,7 +36,7 @@ This folder holds Week 2's answer sheets and the code for its labs and checkpoin
 | Lab 3: The guestbook in Java | Labs (formative) | 6 | `Lab 3.md` | `lab3/` |
 | T3: The applications API by hand | Tickets | 100 | `T3.md` | `applied-java` repo |
 | T4: Wired, configured and shipped | Tickets | 100 | `T4.md` | `applied-java` repo |
-| Checkpoint: A small JSON service in plain Java, 90 minutes | Checkpoint | 100 | `Checkpoint.md` | `checkpoint/` |
+| Checkpoint: A small JSON service in plain Java, 90 minutes | Checkpoint | 100 | `Checkpoint.md` | `fs120-checkpoint` repo |
 | Project: applied-java v0.1: interchangeable with Node, released, and a demo | Module Project + Demo | 100 | `Project.md` | `applied-java` repo |
 | Code review: PR for T3 | Code Review | 10 | `CR T3.md` | `applied-java` repo |
 | Code review: PR for T4 | Code Review | 10 | `CR T4.md` | `applied-java` repo |
@@ -50,7 +50,7 @@ Each sheet's header names the brief it is graded against. Labs are formative: th
 
 - `practice/`: lecture try-its and experiments. Ignored by Git, never submitted.
 - `lab3/`: Lab 3's code, committed with `Lab 3.md`.
-- `checkpoint/`: the Checkpoint's code, committed with `Checkpoint.md`.
+- The Checkpoint is done in its own repo, `fs120-checkpoint`, in `4. Submissions/Repos/`, because the delivery is a pull request. `Checkpoint.md` here links to it.
 - Ticket and project code lives in its own repo, cloned in `4. Submissions/Repos/`: `applied-java`. The answer sheet links to its issue and pull request.
 
 To submit, follow [How each assessment is submitted](../README.md#how-each-assessment-is-submitted) in the module README.

@@ -40,6 +40,7 @@ Weights follow TRACK POLICIES §4; the gradebook is `2. Gradebook/Year2 Sophomor
 | Repo | Holds |
 |---|---|
 | `applied-java` | T1–T4, Project |
+| `fs120-checkpoint` | Checkpoint (the delivery is a pull request) |
 
 Each is its own GitHub repo, cloned in `4. Submissions/Repos/`; issues and pull requests are opened there, and the answer sheet links to them. Labs and checkpoints are committed here unless listed above.
 

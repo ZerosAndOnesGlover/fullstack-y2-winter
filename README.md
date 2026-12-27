@@ -23,6 +23,7 @@ Every `weekN/` also has a `practice/` folder for lecture try-its and experiments
 | Repo | Holds |
 |---|---|
 | `applied-java` | FS 120: T1–T4, Project |
+| `fs120-checkpoint` | FS 120: Checkpoint (the delivery is a pull request) |
 
 These are separate GitHub repos, cloned side by side in `4. Submissions/Repos/`. A repo that carries on across modules collects each module's tickets and project as further pull requests.
 
