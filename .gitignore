@@ -1,0 +1,25 @@
+# Break submission repo: track answer sheets, lab and checkpoint code.
+# Ignore dependencies, build output, secrets, and any folder that is its own
+# Git repo (Git exercises, clones). See the track's AGENTS.md, "Where learner work lives".
+
+# Lecture try-its and Git exercises stay local
+practice/
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+out/
+target/
+.gradle/
+*.class
+*.apk
+*.aab
+.idea/
+local.properties
+.DS_Store
+
+# Secrets: commit .env.example, never .env
+.env
+.env.*
+!.env.example
